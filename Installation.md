@@ -2,6 +2,8 @@
 
 * [Overview](#overview)
 * [Plugin Install](#plugininstall)
+  * [Method 1: Wordpress Plugin System](#method1wordpresspluginsystem)
+  * [Method 2: Manual Plugin Installation](#method2manualplugininstallation)
 * [Azure Account Creation](#azureaccountcreation)
 
 # OverView
