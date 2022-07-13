@@ -1,10 +1,10 @@
 # Table of Contents
 
 * [Overview](#overview)
-* [Plugin Install](#plugininstall)
-  * [Method 1: Wordpress Plugin System](#method1wordpresspluginsystem)
-  * [Method 2: Manual Plugin Installation](#method2manualplugininstallation)
-* [Azure Account Creation](#azureaccountcreation)
+* [Plugin Install](#plugin-install)
+  * [Method 1: Wordpress Plugin System](#method-1-wordpress-plugin-system)
+  * [Method 2: Manual Plugin Installation](#method-2-manual-plugin-installation)
+* [Azure Account Creation](#azure-account-creation)
 
 # OverView
 
